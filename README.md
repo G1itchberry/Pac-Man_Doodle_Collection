@@ -10,7 +10,7 @@ Games
 
 1. Google Pac-Man
 
-2. Google Pac-Plus
+2. Google Pac-Plus: https://google-pac-plus.netlify.app
 
 
 
