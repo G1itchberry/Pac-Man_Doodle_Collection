@@ -12,8 +12,9 @@ Games
 
 2. Google Pac-Plus: https://google-pac-plus.netlify.app
 
-![Google Pac-Plus]([https://github.com/G1itchberry/Pac-Man_Doodle_Collection/blob/main/Google%20Pac-Plus/Google%20Pac-Plus.png)
-
+<p align="center">
+  <img src="https://github.com/G1itchberry/Pac-Man_Doodle_Collection/blob/main/Google%20Pac-Plus/Google%20Pac-Plus.png" alt="google-pacman" style="max-width:100%;">
+</p>
 
 
 Credits
