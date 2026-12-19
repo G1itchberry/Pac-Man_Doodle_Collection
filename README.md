@@ -8,9 +8,13 @@ A fork of Macek's repo for Pac-Man's 30th Anniversary Doodle that aims to fix an
 Games
 -----
 
-1. Google Pac-Man
+1. Google Pac-Man: [Play here!](https://google-pac-man.netlify.app)
 
-2. Google Pac-Plus: https://google-pac-plus.netlify.app
+<p align="center">
+  <img src="https://github.com/G1itchberry/Pac-Man_Doodle_Collection/blob/main/Google%20Pac-Man/Google%20Pac-Man.png" alt="google-pacman" style="max-width:100%;">
+</p>
+
+2. Google Pac-Plus: [Play here!](https://google-pac-plus.netlify.app)
 
 <p align="center">
   <img src="https://github.com/G1itchberry/Pac-Man_Doodle_Collection/blob/main/Google%20Pac-Plus/Google%20Pac-Plus.png" alt="google-pacman" style="max-width:100%;">
